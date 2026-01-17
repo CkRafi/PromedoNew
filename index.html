@@ -13,7 +13,7 @@
       <div class="header-content">
         <div class="logo">
       <div>
-        <img src ="./assets/promedoLogoc1.png" style="width: 250px; height:70px ;" alt="Medical professionals studying together">
+        <img src ="./assets/promedoLogoc1.png" style="width: 220px; height:60px ;" alt="Medical professionals studying together">
       </div>     
            <span class="logo-text"></span>
         </div>
@@ -24,7 +24,7 @@
           <a href="#about" class="nav-link">About</a>
           <a href="#courses" class="nav-link">Courses</a>
           <a href="#contact" class="nav-link">Contact</a>
-          <button class="btn btn-primary btn-sm">Sign Up</button>
+          <button class="btn btn-primary btn-sm">Sign up</button>
         </nav>
 
         <!-- Mobile Menu Button -->
@@ -46,17 +46,32 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero" style="background-image: url('./assets/medical-professionals-doctors-studying-together.jpg'); height: 600px;">
-    <div class="section-container">
-      <div class="hero-content">
-        <h1 class="hero-title">Welcome to Promedo,</h1>
-        <p class="hero-subtitle">your trusted gateway to building a successful medical career abroad. We specialize in guiding MBBS graduates through the essential licensing exams required in Gulf and Arab countries—such as DHA, HAAD, MOH, SMLE, QCHP, and more. With expert mentors, structured learning, and exam-focused training, Promedo ensures you are fully prepared to achieve your international medical goals.</p>
-        <div class="hero-buttons">
-          <button class="btn btn-primary">Join Promedo Today</button>
-          <button class="btn btn-secondary">Explore Courses</button>
-        </div>
+<!-- Hero Section -->
+<section id="home" class="hero hero-modern">
+  <div class="section-container hero-container">
+
+    <!-- LEFT CONTENT (SAME CONTENT) -->
+    <div class="hero-content hero-left">
+      <h1 class="hero-title">Welcome to Promedo,</h1>
+
+      <p class="hero-subtitle">
+Promedo is a doctor-led global educational platform supporting international medical professionals in achieving successful careers across the GCC by offering comprehensive GCC licensing exam preparation along with complete end-to-end licensing support and personalized mentorship.
+      <div class="hero-buttons">
+<button class="btn btn-primary" onclick="document.getElementById('join-form').scrollIntoView({ behavior: 'smooth' });">
+  Join Promedo Today
+</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'});">
+          Explore Courses</button>
       </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="hero-image-card">
+      <img src="./assets/medical-professionals-doctors-studying-together.jpg" alt="Medical Students">
+    </div>
+
+  </div>
+</section>
 
       <!-- <div class="hero-image">
         <img src="./assets/medical-professionals-doctors-studying-together.jpg" alt="Medical professionals studying together">
@@ -73,18 +88,20 @@
         <div class="card card-vision">
           <div class="card-icon">💡</div>
           <h3>Our Vision</h3>
-          <p>Our vision is to help every doctor achieve their dream of working abroad. We want to guide and support MBBS graduates so they can confidently pass their exams and build a successful medical career in countries around the world.</p>
+          <p>To become the most trusted global gateway for international medical professionals aspiring to practice in the GCC, by setting the highest standards in licensing examination preparation, dataflow verification, and end-to-end licensing support.</p>
         </div>
 
         <div class="card card-mission">
           <div class="card-icon">🎯</div>
           <h3>Our Mission</h3>
-          <p>Our mission is to provide easy, effective, and reliable coaching for doctors preparing for international licensing exams. We aim to offer the right guidance, quality study materials, and expert support so every MBBS graduate can pass their exams with confidence and start a successful medical career abroad.</p>
+          <p>To empower international medical professionals through comprehensive, doctor-led licensing examination preparation and end-to-end GCC licensing support.
+Promedo is committed to delivering globally accessible, high-quality study resources, personalized mentorship, and seamless assistance with dataflow verification, credentialing, and exam scheduling, enabling medical professionals to confidently achieve their GCC career goals.</p>
         </div>
       </div>
     </div>
   </section>
 
+  
   <!-- Why Choose Promedo -->
   <section class="why-choose">
     <div class="section-container">
@@ -93,37 +110,44 @@
       <div class="cards-grid cards-3">
         <div class="card feature-card">
           <div class="card-icon-bg">🌍</div>
-          <h3>Global Access to GCC GP Exam Preparation</h3>
-          <p>Complete coaching for DHA, MOH, SMLE, KMLE, OMSB, and other Gulf licensing exams.</p>
+          <h3>Global Access </h3>
+          <p>Global Access to GCC GP Examination Preparation  
+Comprehensive study materials and expert support for all GCC licensing examinations.
+</p>
         </div>
 
         <div class="card feature-card">
           <div class="card-icon-bg">📚</div>
           <h3>High-Yield Study Materials</h3>
-          <p> Exam-focused content designed to help you learn faster and score higher.</p>
+          <p> Reliable, exam-focused content designed to help you learn efficiently and achieve higher scores.
+
+</p>
         </div>
 
         <div class="card feature-card">
           <div class="card-icon-bg">⚡</div>
           <h3>Fast-Track Study Plans</h3>
-          <p>Real-world exam strategies and hands-on practice with actual test patterns.</p>
+          <p>Structured study plans designed to help busy doctors balance clinical duties, family life, and exam preparation effectively.
+</p>
         </div>
 
         <div class="card feature-card">
           <div class="card-icon-bg">✍🏻</div>
           <h3>Dataflow & PSV Support</h3>
-          <p>Assistance with Dataflow verification and Primary Source Verification.</p>
+          <p>Expert assistance with Dataflow verification and Primary Source Verification (PSV).
+</p>
         </div>
 
         <div class="card feature-card">
           <div class="card-icon-bg">🇨🇳</div>
           <h3>CHSI Verification Help</h3>
-          <p>Support for China Higher Education Student Information (CHSI) verification process.</p>
+          <p>Dedicated support for China Higher Education Student Information (CHSI) verification.
+</p>
         </div> 
         <div class="card feature-card">
           <div class="card-icon-bg">🗓️</div>
           <h3>Exam Scheduling Assistance</h3>
-          <p>Help with booking Prometric/Pearson VUE exams and managing exam credentials.</p>
+          <p>End-to-end guidance and support to ensure a smooth and seamless licensing process.</p>
         </div>
       </div>
     </div>
@@ -137,101 +161,100 @@
       
       <div class="cards-grid cards-3">
         <div class="card course-card">
-          <div class="course-header">📖 DHA Exam Mastery</div>
-          <p>Comprehensive preparation for Dubai Health Authority licensing exam</p>
-          <div class="course-duration">⏱️ 12 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
+          <div class="course-header">📖 DHA Examination</div>
+          <p>Dubai Health Authority.</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20DHA%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you."
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>
         </div>
 
         <div class="card course-card">
-          <div class="course-header">📖 HAAD & DOH Excellence</div>
-          <p>Complete coaching for Abu Dhabi Department of Health exams</p>
-          <div class="course-duration">⏱️ 14 weeks</div> 
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 HAAD / DOH Examination</div>
+          <p>Abu Dhabi Department of Health.</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div> 
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20HAAD/DOH%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>        </div>
 
         <div class="card course-card">
-          <div class="course-header">📖 MOH UAE Excellence</div>
-          <p>Targeted training for UAE Ministry of Health licensing</p>
-          <div class="course-duration">⏱️ 10 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 MOH UAE Examination</div>
+          <p>UAE Ministry of Health licensing Examination for other Emirates.</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20MOH%20UAE%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>          
+</div>
 
         <div class="card course-card">
-          <div class="course-header">📖 SMLE Saudi Success</div>
-          <p>In-depth preparation for Saudi Medical Licensing Exam</p>
-          <div class="course-duration">⏱️ 12 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 SMLE Examination</div>
+          <p>Saudi Medical Licensing Examination</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20SMLE%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>          </div>
 
         <div class="card course-card">
-          <div class="course-header">📖 Qatar QCHP/Prometric</div>
-          <p>Expert guidance for Qatar Council for Healthcare Practitioners</p>
-          <div class="course-duration">⏱️ 10 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 QCHP Examination</div>
+          <p>Qatar Council for Health Professionals </p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20QCHP%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>          </div>
 
         <div class="card course-card">
-          <div class="course-header">📖 Oman OMSB Certification</div>
-          <p>Complete course for Oman Medical Specialty Board exam</p>
-          <div class="course-duration">⏱️ 11 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 OMSB Examination</div>
+          <p>Oman Medical Specialty Board Examination</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20OMSB%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>          </div>
 
         <div class="card course-card">
-          <div class="course-header">📖 Bahrain Prometric</div>
-          <p>Specialized training for Bahrain Prometric licensing examination</p>
-          <div class="course-duration">⏱️ 11 weeks</div>
-          <button class="btn btn-primary btn-sm w-full">Enroll Now</button>
-        </div>
+          <div class="course-header">📖 NHRA/BMLE Examination</div>
+          <p>National Health Regulatory Authority -Bahrain Medical Licensing Examination .</p>
+          <div class="course-duration">⏱️ Flexible Duration
+Based on candidate’s baseline & exam timeline</div>
+<a href="https://wa.me/919037384400?text=Hi,%20I%20am%20interested%20in%20enrolling%20in%20your%20NHRA/BMLE%20medical%20licensing%20exam%20coaching%20program.%20Kindly%20share%20details%20regarding%20the%20course%20structure.%20Thank%20you.
+"
+   target="_blank">
+  <button class="btn btn-primary btn-sm w-full">
+    Enroll Now
+  </button>
+</a>          </div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="testimonials">
-    <div class="section-container">
-      <h2 class="section-title">Success Stories from Our Students</h2>
-      
-      <div class="cards-grid cards-3">
-        <div class="card testimonial-card">
-          <div class="testimonial-header">
-            <div class="testimonial-avatar">A</div>
-            <div>
-              <h4>Dr. Aisha Khan</h4>
-              <p class="testimonial-role">DHA Exam - Passed</p>
-            </div>
-          </div>
-          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
-          <p class="testimonial-text">"Promedo transformed my preparation. The expert guidance and structured approach helped me pass on my first attempt!"</p>
-        </div>
-
-        <div class="card testimonial-card">
-          <div class="testimonial-header">
-            <div class="testimonial-avatar">A</div>
-            <div>
-              <h4>Dr. Ahmed Hassan</h4>
-              <p class="testimonial-role">SMLE - Passed</p>
-            </div>
-          </div>
-          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
-          <p class="testimonial-text">"Outstanding coaching quality. The materials are current, the mentors are supportive, and the results speak for themselves."</p>
-        </div>
-
-        <div class="card testimonial-card">
-          <div class="testimonial-header">
-            <div class="testimonial-avatar">F</div>
-            <div>
-              <h4>Dr. Fatima Al-Zahra</h4>
-              <p class="testimonial-role">MOH UAE - Passe</p>
-            </div>
-          </div>
-          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
-          <p class="testimonial-text">"Best decision I made for my medical career. Promedo provided the confidence and knowledge I needed to succeed."</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- FAQ Section -->
   <section class="faq">
@@ -245,7 +268,8 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" id="faq-0">
-            <p>Promedo offers specialized coaching for DHA, HAAD/DOH, MOH UAE, SMLE, QCHP/Prometric, OMSB, and Bahrain Prometric exams. Each course is tailored to specific licensing requirements.</p>
+            <p>Promedo offers comprehensive GCC licensing examination preparation for General Practitioner doctors, including DHA, MOH, DOH, OMSB, QCHP, KMLE, and SMLE.
+</p>
           </div>
         </div>
 
@@ -255,19 +279,12 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" id="faq-1">
-            <p>You can join Promedo by filling out our registration form on the website, selecting your desired course, and completing the enrollment process. Our admissions team will guide you through the entire process.</p>
+            <p>You can join Promedo by signing up on our platform or contacting us via WhatsApp to enroll in your desired licensing exam preparation program.
+
+</p>
           </div>
         </div>
 
-        <div class="faq-item">
-          <button class="faq-button" data-faq="2">
-            <span>Is there certification upon completion?</span>
-            <span class="faq-icon">+</span>
-          </button>
-          <div class="faq-answer" id="faq-2">
-            <p>Yes, you receive a Promedo completion certificate upon finishing the course. This certificate validates your preparation and commitment to your medical career goals.</p>
-          </div>
-        </div>
 
         <div class="faq-item">
           <button class="faq-button" data-faq="3">
@@ -275,7 +292,8 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" id="faq-3">
-            <p>Promedo offers flexible learning options including live online classes, recorded sessions, one-on-one mentoring, and self-paced study materials. You can choose the mode that works best for your schedule.</p>
+            <p>Promedo provides globally accessible, structured, and exam-focused online learning supported by high-quality study materials and mentorship from doctors who have recently cleared these exams.
+</p>
           </div>
         </div>
 
@@ -285,7 +303,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" id="faq-4">
-            <p>Course duration varies from 10-14 weeks depending on the specific exam. Each course is structured to provide comprehensive preparation while maintaining manageable study load.</p>
+            <p>Course duration varies based on the selected licensing exam and individual study plan.</p>
           </div>
         </div>
 
@@ -295,7 +313,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer" id="faq-5">
-            <p>Yes, all students receive updated study materials, practice questions, mock exams, and reference resources. Materials are regularly updated based on the latest exam patterns.</p>
+            <p>Yes, Promedo provides comprehensive, high-quality study materials specifically tailored to GCC licensing examinations.</p>
           </div>
         </div>
       </div>
@@ -303,25 +321,83 @@
   </section>
 
   <!-- About Us Section -->
-  <section id="about" class="about">
+  <!-- About Us Section -->
+<section id="about" class="about">
+  <div class="section-container">
+    <div class="about-content" style="display:flex; justify-content:center;">
+      
+      <div class="about-text" style="max-width:1000px; text-align:center;">
+
+        <h2 style="font-size:36px; font-weight:700; margin-bottom:20px; color:#1e3a8a;">
+          About Promedo,
+        </h2>
+
+        <p style="font-size:17px; line-height:1.8; color:#475569; margin-bottom:18px;">
+          Promedo is a doctor-led global platform committed to supporting international medical professionals in achieving successful careers across the GCC countries. We provide comprehensive licensing examination preparation for general practitioners, along with complete end-to-end licensing assistance.
+        </p>
+
+        <p style="font-size:17px; line-height:1.8; color:#475569; margin-bottom:18px;">
+          Our platform offers globally accessible, high-quality study materials for licensing examinations such as DHA, MOH, SMLE, OMSB, and more, supported by structured, exam-focused learning schedules designed to help doctors succeed in GCC licensing examinations. Beyond exam preparation, Promedo delivers expert support with Dataflow and Primary Source Verification (PSV), credentialing, CHSI verification, and exam scheduling, ensuring a smooth, transparent, and well-guided licensing journey.
+        </p>
+
+        <p style="font-size:17px; line-height:1.8; color:#475569;">
+          Built by doctors, for doctors, Promedo understands the challenges of balancing clinical responsibilities with exam preparation. Through personalized mentorship, trusted expertise, and professional guidance, we bridge the gap between ambition and opportunity, empowering medical professionals to confidently navigate every stage of the GCC medical licensing process.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+  <section class="testimonials">
     <div class="section-container">
-      <div class="about-content">
-        <div class="about-text">
-          <h2>About Promedo</h2>
-          <p>Promedo was founded with a singular mission: to bridge the gap between medical education and global career opportunities. We recognized that brilliant doctors needed expert guidance to navigate international licensing exams.</p>
-          <p>Today, Promedo stands as a trusted partner for thousands of medical professionals, helping them unlock doors to fulfilling careers across the Middle East and beyond. Our commitment to excellence and student success drives every decision we make.</p>
-          <p>With expert faculty, cutting-edge resources, and a supportive community, Promedo transforms aspirations into achievements. Join us and become part of a movement shaping the future of global medicine.</p>
+      <h2 class="section-title">Testimonials</h2>
+      
+      <div class="cards-grid cards-3">
+        <div class="card testimonial-card">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <h4>Dr. Maya Rag 🇾🇪</h4>
+              <p class="testimonial-role">QCHP Exam - Passed</p>
+            </div>
+          </div>
+          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+          <p class="testimonial-text">"I am truly grateful to Promedo for their invaluable support in preparing for my Qatar General Practitioner exam. The focused question banks and well-structured review materials made a remarkable difference, allowing me to study efficiently in a short time. Thank you to the entire Promedo team for their dedication and guidance."</p>
         </div>
 
-        <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1560264357-8d9766d45b91?w=500&h=400&fit=crop" alt="Promedo classroom">
+        <div class="card testimonial-card">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">J</div>
+            <div>
+              <h4>Dr Jestin Joseph 🇮🇳</h4>
+              <p class="testimonial-role">OMSB Exam - Passed</p>
+            </div>
+          </div>
+          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+          <p class="testimonial-text">"The crisp and precise notes were a lifesaver! I was able to revise everything at the last moment with ease. Highly recommended for anyone who doesn’t have much time left before exams. Thank you, Team Promedo!"</p>
+        </div>
+
+        <div class="card testimonial-card">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">M</div>
+            <div>
+              <h4>Dr Muhammed Shiraz 🇮🇳</h4>
+              <p class="testimonial-role">DHA Exam - Passe</p>
+            </div>
+          </div>
+          <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+          <p class="testimonial-text">"A huge thanks to the amazing PROMEDO team and Dr Saleem for their constant support and guidance throughout my DHA exam preparation. The notes, recalls, and expert tips were incredibly helpful and made a big difference in my journey.
+I’m truly grateful for all your efforts — happy to share that I’ve passed my DHA exam!"</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Join Form Section -->
-  <section class="join-form">
+<section class="join-form" id="join-form">
     <div class="section-container">
       <h2 class="section-title">Join Promedo Today</h2>
       <p class="section-subtitle">Take the first step towards your global medical career. Fill out the form below and let our team help you succeed.</p>
@@ -346,13 +422,13 @@
           <label for="course">Interested Course</label>
           <select id="course" name="course" required>
             <option value="">Select a course</option>
-            <option value="DHA">DHA Exam Mastery</option>
-            <option value="HAAD">HAAD & DOH Excellence</option>
-            <option value="MOH">MOH UAE Excellence</option>
-            <option value="SMLE">SMLE Saudi Success</option>
-            <option value="Qatar">Qatar QCHP/Prometric</option>
-            <option value="Oman">Oman OMSB Certification</option>
-            <option value="Bahrain">Bahrain Prometric</option>
+            <option value="DHA">DHA </option>
+            <option value="HAAD">HAAD/DOH </option>
+            <option value="MOH">MOH</option>
+            <option value="SMLE">SMLE </option>
+            <option value="Qatar">QCHP</option>
+            <option value="Oman">OMSB</option>
+            <option value="Bahrain">NHRA/BMLE</option>
           </select>
         </div>
 
@@ -361,53 +437,76 @@
           <textarea id="message" name="message" placeholder="Tell us about your goals and questions..." rows="4"></textarea>
         </div>
 
-        <button type="submit" class="btn btn-primary w-full">Join Promedo Today</button>
+<button type="submit" class="btn btn-primary w-full">
+  Submit
+</button>
+
       </form>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <div class="section-container">
-      <h2 class="section-title">Get in Touch</h2>
+ <!-- Contact Section -->
+<section id="contact" class="contact">
+  <div class="section-container">
+    <h2 class="section-title" style="text-align:center;">Get in Touch</h2>
+
+    <div class="contact-content" style="display:flex; justify-content:center;">
       
-      <div class="contact-content">
-        <div class="contact-info">
-          <div class="contact-item">
-            <div class="contact-icon">📞</div>
-            <h3>Phone</h3>
-            <p>+1 (555) 123-4567</p>
-            <p>+1 (555) 987-6543</p>
-          </div>
+      <div class="contact-info" style="display:flex; flex-wrap:wrap; max-width:800px; justify-content:center; gap:40px;">
 
-          <div class="contact-item">
-            <div class="contact-icon">✉️</div>
-            <h3>Email</h3>
-            <p>info@promedo.com</p>
-            <p>support@promedo.com</p>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon">📍</div>
-            <h3>Address</h3>
-            <p>123 Medical Plaza, Dubai, UAE</p>
-            <p>Post Code: 12345</p>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon">🕐</div>
-            <h3>Working Hours</h3>
-            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
-            <p>Saturday: 10:00 AM - 4:00 PM</p>
-          </div>
+        <!-- Phone -->
+        <div class="contact-item" style="width:300px; text-align:center;">
+          <div class="contact-icon">📞</div>
+          <h3>Phone</h3>
+          <p>+91 90373 84400</p>
         </div>
 
-        <div class="contact-map">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.0!2d55.188!3d25.166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f6d0000000001%3A0x1234567890abcdef!2sDubai%2C%20UAE!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <!-- Email -->
+        <div class="contact-item" style="width:300px; text-align:center;">
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <p>
+            <a href="mailto:info.promedo@gmail.com">
+              info.promedo@gmail.com
+            </a>
+          </p>
         </div>
+
+        <!-- Instagram -->
+        <div class="contact-item" style="width:300px; text-align:center;">
+          <div class="contact-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" 
+                 alt="Instagram" 
+                 style="width:28px; height:28px; object-fit:contain;">
+          </div>
+          <h3>Instagram</h3>
+          <p>
+            <a href="https://instagram.com/promedo_official" target="_blank">
+              @promedo_official
+            </a>
+          </p>
+        </div>
+
+        <!-- Facebook -->
+        <div class="contact-item" style="width:300px; text-align:center;">
+          <div class="contact-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/124/124010.png" 
+                 alt="Facebook" 
+                 style="width:28px; height:28px; object-fit:contain;">
+          </div>
+          <h3>Facebook</h3>
+          <p>
+            <a href="https://facebook.com/promedo" target="_blank">
+              Promedo Official
+            </a>
+          </p>
+        </div>
+
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- Footer -->
   <footer class="footer">
@@ -415,8 +514,8 @@
       <div class="footer-content">
         <div class="footer-brand">
           <div class="logo">
-            <div class="logo-icon">P</div>
-            <span class="logo-text">Promedo</span>
+            <div class="logo-icon">Promedo:</div>
+            <span class="logo-text"></span>
           </div>
           <p>Empowering medical professionals to achieve global career success through expert coaching and comprehensive exam preparation.</p>
         </div>
@@ -457,7 +556,7 @@
       </div>
     </div>
   </footer>
-
   <script src="./script.js"></script>
+
 </body>
 </html>

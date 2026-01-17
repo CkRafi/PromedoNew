@@ -40,23 +40,35 @@ faqButtons.forEach((button) => {
   })
 })
 
-// Form Submission
+// ===============================
+// Form Submission → Send to WhatsApp
+// ===============================
 const joinForm = document.getElementById("joinForm")
 
 if (joinForm) {
   joinForm.addEventListener("submit", (e) => {
     e.preventDefault()
 
-    const formData = {
-      fullName: document.getElementById("fullName").value,
-      email: document.getElementById("email").value,
-      phoneNumber: document.getElementById("phone").value,
-      course: document.getElementById("course").value,
-      message: document.getElementById("message").value,
-    }
+    const fullName = document.getElementById("fullName").value
+    const email = document.getElementById("email").value
+    const phone = document.getElementById("phone").value
+    const course = document.getElementById("course").value
+    const message = document.getElementById("message").value
 
-    console.log("Form submitted:", formData)
-    alert("Thank you for submitting the form! Our team will contact you soon.")
+    const whatsappMessage =
+      "Hi Promedo Team,%0A%0A" +
+      "I have submitted an enquiry through your website. Please find my details below:%0A%0A" +
+      "Name: " + fullName + "%0A" +
+      "Email: " + email + "%0A" +
+      "Phone: " + phone + "%0A" +
+      "Interested Exam: " + course + "%0A" +
+      "Message: " + message + "%0A%0A" +
+      "Kindly contact me at your earliest convenience. Thank you."
+
+    const whatsappURL =
+      "https://wa.me/919037384400?text=" + whatsappMessage
+
+    window.open(whatsappURL, "_blank")
 
     joinForm.reset()
   })
