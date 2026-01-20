@@ -907,3 +907,47 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+
+  padding: 0 !important;        /* 🔥 FORCE RESET */
+  margin: 0;
+
+  display: flex !important;     /* 🔥 FORCE FLEX */
+  align-items: center !important;
+  justify-content: center !important;
+
+  border-radius: 6px;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;               /* 🔥 IMPORTANT */
+  text-decoration: none;
+
+  box-sizing: border-box;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.social-icon i {
+  display: flex;                /* 🔥 FORCE ICON CENTER */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover */
+.social-icon:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+/* Brand colors */
+.facebook { background: #1877f2; }
+.instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+.whatsapp { background: #25d366; }
+.twitter { background: #000; }
